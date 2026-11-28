@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | MBALLO AMADOU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">MBALLO <span>AMADOU</span></a>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="presentation.html">Présentation</a>
+        <a href="competences.html">Compétences</a>
+        <a class="active" href="projets.html">Projets</a>
+        <a href="veille.html">Veille</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="page">
+
+    <h1>Mes projets informatiques</h1>
+    <p class="subtitle">Mes réalisations pratiques en systèmes, réseaux et cybersécurité</p>
+
+    <div class="grid">
+
+        <section class="card">
+            <h2>🧪 Laboratoire personnel</h2>
+            <p>
+                Création d'un environnement virtuel sous VirtualBox
+                avec plusieurs machines Windows et Linux.
+            </p>
+            <ul>
+                <li>Machines virtuelles Windows et Linux</li>
+                <li>Configuration réseau</li>
+                <li>Tests de connectivité</li>
+                <li>Expérimentations en cybersécurité</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>🔍 Analyse réseau avec Wireshark</h2>
+            <p>
+                Capture et analyse des paquets réseau afin
+                de comprendre les communications entre machines.
+            </p>
+            <ul>
+                <li>Analyse DNS et HTTP</li>
+                <li>Étude du TCP 3-way handshake</li>
+                <li>Identification des adresses IP</li>
+            </ul>
+            <img src="images/wireshark-capture.png"
+                 alt="Capture Wireshark"
+                 class="project-img">
+        </section>
+
+        <section class="card">
+            <h2>🔐 Audit réseau avec Nmap</h2>
+            <p>
+                Réalisation de scans réseau dans un environnement
+                de laboratoire afin d'identifier les hôtes actifs
+                et les services exposés.
+            </p>
+            <ul>
+                <li>Scan TCP SYN (-sS)</li>
+                <li>Détection de versions (-sV)</li>
+                <li>Identification des ports ouverts</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>🌐 Configuration de VLAN</h2>
+            <p>
+                Conception d'un réseau segmenté avec Cisco
+                Packet Tracer.
+            </p>
+            <ul>
+                <li>VLAN 10 – Administration</li>
+                <li>VLAN 20 – Utilisateurs</li>
+                <li>Configuration Access et Trunk</li>
+                <li>Routage inter-VLAN</li>
+                <li>Tests de connectivité</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>🖥️ Gestion de parc informatique – GLPI</h2>
+            <p>
+                Installation et configuration de GLPI sur Debian.
+                Gestion des utilisateurs, du matériel et des tickets
+                d'assistance informatique.
+            </p>
+            <img src="images/glpi.png"
+                 alt="Interface du projet GLPI"
+                 class="project-img">
+        </section>
+
+        <section class="card">
+            <h2>🛡️ Administration Windows Server</h2>
+            <p>
+                Mise en place d'un environnement Active Directory
+                pour administrer un domaine Windows.
+            </p>
+            <ul>
+                <li>Création d'un domaine</li>
+                <li>Gestion des utilisateurs et groupes</li>
+                <li>Configuration DNS et DHCP</li>
+                <li>Stratégies de groupe GPO</li>
+                <li>Intégration des postes au domaine</li>
+            </ul>
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 MBALLO AMADOU – Portfolio
+</footer>
+
+</body>
+</html>
