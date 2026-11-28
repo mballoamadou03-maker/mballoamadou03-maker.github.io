@@ -2,10 +2,10 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Compétences | MBALLO AMADOU</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences | MBALLO AMADOU</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -22,8 +22,9 @@
 </header>
 
 <main class="page">
+
     <h1>Mes compétences</h1>
-    <p class="subtitle">Technologies, outils et environnements informatiques</p>
+    <p class="subtitle">Mes connaissances techniques et informatiques</p>
 
     <div class="grid">
 
@@ -31,8 +32,8 @@
             <h2>🌐 Réseaux informatiques</h2>
             <ul>
                 <li>TCP/IP et adressage IPv4</li>
-                <li>VLAN et Trunk</li>
-                <li>Routage et inter-VLAN</li>
+                <li>Configuration VLAN</li>
+                <li>Trunk et routage inter-VLAN</li>
                 <li>DHCP et DNS</li>
                 <li>Cisco Packet Tracer</li>
             </ul>
@@ -43,7 +44,7 @@
             <ul>
                 <li>Windows Server</li>
                 <li>Active Directory</li>
-                <li>Gestion des GPO</li>
+                <li>Gestion des utilisateurs et GPO</li>
                 <li>Linux, Debian et Ubuntu</li>
                 <li>VirtualBox</li>
             </ul>
@@ -73,9 +74,12 @@
         </section>
 
     </div>
+
 </main>
 
-<footer>© 2026 MBALLO AMADOU</footer>
+<footer>
+    © 2026 MBALLO AMADOU – Portfolio
+</footer>
 
 </body>
 </html>
