@@ -1,269 +1,136 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de MBALLO AMADOU, étudiant en BTS SIO SISR, réseaux et cybersécurité.">
-    <title>Portfolio | MBALLO AMADOU</title>
+
+    <title>Portfolio - BTS SIO SISR</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header class="header">
-    <a href="#accueil" class="logo">MBALLO <span>AMADOU</span></a>
+    <!-- EN-TÊTE ET MENU DE NAVIGATION -->
+    <header>
+        <h1>Mon Portfolio</h1>
 
-    <nav class="navbar">
-        <a href="#accueil">Accueil</a>
-        <a href="#presentation">Présentation</a>
-        <a href="ecole.html">Mon école</a>
-        <a href="#competences">Compétences</a>
-        <a href="#projets">Projets</a>
-        <a href="#veille">Veille</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+        <nav>
+            <a href="index.html" class="active">Accueil</a>
+            <a href="presentation.html">Présentation</a>
+            <a href="ecole.html">Mon école</a>
+            <a href="competences.html">Compétences</a>
+            <a href="projets.html">Projets</a>
+            <a href="veille.html">Veille technologique</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
-<main>
 
-    <!-- ACCUEIL -->
-    <section id="accueil" class="hero">
-        <p class="welcome">BIENVENUE SUR MON PORTFOLIO</p>
-        <h1>MBALLO AMADOU</h1>
-        <h2>Étudiant <span>Réseaux & Cybersécurité</span></h2>
+    <!-- CONTENU PRINCIPAL -->
+    <main>
 
-        <p class="hero-text">
-            BTS SIO SISR | Administration systèmes et réseaux |
-            Sécurité informatique
-        </p>
+        <!-- ACCUEIL -->
+        <section class="page-header">
+            <h2>Bienvenue sur mon portfolio</h2>
 
-        <a href="#projets" class="btn">Découvrir mes projets</a>
-    </section>
-
-    <!-- PRESENTATION -->
-    <section id="presentation" class="section">
-        <h2 class="section-title">À propos de moi</h2>
-
-        <div class="card">
             <p>
-                Étudiant en BTS SIO SISR, spécialisé en réseaux,
-                systèmes et cybersécurité. Je développe mes compétences
-                à travers des projets pratiques en administration réseau,
-                Windows Server, Active Directory, Linux, virtualisation
-                et sécurité informatique.
+                Étudiant en deuxième année de BTS Services Informatiques
+                aux Organisations, option Solutions d'Infrastructure,
+                Systèmes et Réseaux (SISR).
             </p>
 
             <p>
-                Je recherche un stage ou une alternance afin de mettre
-                en pratique mes connaissances et d'acquérir une expérience
-                professionnelle dans le domaine des systèmes, réseaux
-                et de la cybersécurité.
-            </p>
-        </div>
-    </section>
-
-    <!-- COMPETENCES -->
-    <section id="competences" class="section">
-        <h2 class="section-title">Mes compétences</h2>
-
-        <div class="skills">
-
-            <div class="skill">Wireshark</div>
-            <div class="skill">Nmap</div>
-            <div class="skill">Linux</div>
-            <div class="skill">Packet Tracer</div>
-            <div class="skill">Metasploit (bases)</div>
-            <div class="skill">TCP/IP</div>
-            <div class="skill">DNS</div>
-            <div class="skill">HTTP</div>
-            <div class="skill">Windows Server</div>
-            <div class="skill">Active Directory</div>
-            <div class="skill">GLPI</div>
-            <div class="skill">VirtualBox</div>
-            <div class="skill">DHCP</div>
-            <div class="skill">VLAN</div>
-
-        </div>
-    </section>
-
-    <!-- PROJETS -->
-    <section id="projets" class="section">
-        <h2 class="section-title">Mes projets informatiques</h2>
-
-        <div class="projects">
-
-            <article class="project-card">
-                <h3>🧪 Laboratoire personnel</h3>
-
-                <p>
-                    Mise en place d'environnements virtuels sous Linux
-                    et Windows afin de simuler des environnements réseau,
-                    analyser des flux et comprendre les mécanismes
-                    de sécurité informatique.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>🔍 Analyse de trafic réseau – Wireshark</h3>
-
-                <p>
-                    Capture et analyse de paquets réseau afin d'identifier
-                    les protocoles utilisés et d'étudier le TCP
-                    3-way handshake.
-                </p>
-
-                <ul>
-                    <li>Filtrage HTTP et DNS</li>
-                    <li>Analyse du TCP 3-way handshake</li>
-                    <li>Identification des IP source et destination</li>
-                </ul>
-
-                <img src="images/wireshark-capture.png"
-                     alt="Analyse TCP avec Wireshark"
-                     class="project-img">
-
-                <p class="img-caption">
-                    Capture du TCP 3-way handshake dans Wireshark.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>🔐 Audit de sécurité réseau – Nmap</h3>
-
-                <p>
-                    Réalisation de scans réseau afin d'identifier
-                    les hôtes actifs, les ports ouverts et les services
-                    exposés.
-                </p>
-
-                <ul>
-                    <li>Scan TCP SYN (-sS)</li>
-                    <li>Détection de versions (-sV)</li>
-                    <li>Identification du système d'exploitation (-O)</li>
-                    <li>Analyse des ports 22, 80, 443 et 3389</li>
-                </ul>
-            </article>
-
-            <article class="project-card">
-                <h3>🌐 Réseau segmenté avec VLAN</h3>
-
-                <p>
-                    Conception et configuration d'un réseau local
-                    segmenté en plusieurs VLAN afin d'isoler les services
-                    et renforcer la sécurité interne.
-                </p>
-
-                <ul>
-                    <li>VLAN 10 – Administration</li>
-                    <li>VLAN 20 – Utilisateurs</li>
-                    <li>Configuration des ports Access</li>
-                    <li>Configuration Trunk</li>
-                    <li>Routage inter-VLAN</li>
-                    <li>Tests de connectivité</li>
-                </ul>
-            </article>
-
-            <article class="project-card">
-                <h3>🖥️ Projet GLPI – Gestion de parc informatique</h3>
-
-                <p>
-                    Installation et configuration de GLPI sur serveur Linux.
-                    Gestion des tickets, création d'utilisateurs,
-                    inventaire du matériel informatique et suivi
-                    des incidents.
-                </p>
-
-                <img src="images/glpi.png"
-                     alt="Interface du projet GLPI"
-                     class="project-img">
-            </article>
-
-            <article class="project-card">
-                <h3>🛡️ Administration Windows Server</h3>
-
-                <p>
-                    Mise en place d'un environnement Active Directory
-                    avec gestion des utilisateurs, des groupes,
-                    des unités organisationnelles et des stratégies
-                    de groupe (GPO).
-                </p>
-
-                <ul>
-                    <li>Installation de Windows Server</li>
-                    <li>Configuration Active Directory</li>
-                    <li>Gestion DNS et DHCP</li>
-                    <li>Création et gestion des GPO</li>
-                    <li>Intégration de postes au domaine</li>
-                </ul>
-            </article>
-
-        </div>
-    </section>
-
-    <!-- VEILLE -->
-    <section id="veille" class="section">
-        <h2 class="section-title">Veille technologique</h2>
-
-        <div class="card">
-            <h3>🔎 Réseaux et cybersécurité</h3>
-
-            <p>
-                Je m'intéresse à l'évolution des technologies réseau,
-                aux nouvelles menaces informatiques, aux vulnérabilités
-                et aux solutions de protection des systèmes d'information.
+                Passionné par les réseaux informatiques, l'administration
+                systèmes et la cybersécurité, je vous présente ici mon
+                parcours, mes compétences et mes réalisations.
             </p>
 
-            <p class="veille-themes">
-                Mes thématiques : cybersécurité, sécurité réseau,
-                administration systèmes et nouvelles vulnérabilités.
-            </p>
-        </div>
-    </section>
+            <a href="presentation.html">Découvrir mon parcours →</a>
+        </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-        <h2 class="section-title">Me contacter</h2>
 
-        <div class="card contact-card">
+        <!-- PRÉSENTATION DES RUBRIQUES -->
+        <section class="card">
 
-            <p>
-                Vous souhaitez échanger avec moi au sujet d'un stage,
-                d'une alternance ou d'une opportunité professionnelle ?
-                N'hésitez pas à me contacter.
-            </p>
+            <h2>Découvrez mon portfolio</h2>
 
-            <p>Email : mballoamadou03@email.com</p>
+            <div class="grid">
 
-            <div class="contact-links">
+                <article class="project-card">
+                    <h3>Mon parcours</h3>
+                    <p>
+                        Découvrez mon profil, mon parcours scolaire
+                        et mon projet professionnel.
+                    </p>
+                    <a href="presentation.html">En savoir plus →</a>
+                </article>
 
-                <a href="https://www.linkedin.com/in/amadou-mballo-45b052366/"
-                   target="_blank" rel="noopener noreferrer"
-                   class="contact-btn linkedin">
-                    LinkedIn
-                </a>
 
-                <a href="https://github.com/mballoamadou03-maker"
-                   target="_blank" rel="noopener noreferrer"
-                   class="contact-btn github">
-                    GitHub
-                </a>
+                <article class="project-card">
+                    <h3>Mon école</h3>
+                    <p>
+                        Découvrez le CFA ITIS, mon établissement
+                        de formation et mon cursus en BTS SIO.
+                    </p>
+                    <a href="ecole.html">Découvrir le CFA ITIS →</a>
+                </article>
 
-                <a href="cv_Amadou_Mballo.pdf"
-                   download
-                   class="contact-btn cv">
-                    📄 Télécharger mon CV
-                </a>
+
+                <article class="project-card">
+                    <h3>Mes compétences</h3>
+                    <p>
+                        Retrouvez mes compétences techniques en
+                        systèmes, réseaux et cybersécurité.
+                    </p>
+                    <a href="competences.html">Voir mes compétences →</a>
+                </article>
+
+
+                <article class="project-card">
+                    <h3>Mes projets et stages</h3>
+                    <p>
+                        Découvrez mes projets réalisés en première
+                        et deuxième année ainsi que mes expériences
+                        professionnelles en stage.
+                    </p>
+                    <a href="projets.html">Voir mes réalisations →</a>
+                </article>
+
+
+                <article class="project-card">
+                    <h3>Veille technologique</h3>
+                    <p>
+                        Consultez mes recherches et mes actualités
+                        dans les domaines des réseaux et de la cybersécurité.
+                    </p>
+                    <a href="veille.html">Découvrir ma veille →</a>
+                </article>
+
+
+                <article class="project-card">
+                    <h3>Me contacter</h3>
+                    <p>
+                        Retrouvez mes coordonnées et téléchargez
+                        mon CV.
+                    </p>
+                    <a href="contact.html">Me contacter →</a>
+                </article>
 
             </div>
-        </div>
-    </section>
 
-</main>
+        </section>
 
-<footer>
-    <p>© 2026 MBALLO AMADOU – Portfolio Réseaux & Cybersécurité</p>
-</footer>
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>© 2026 - Portfolio BTS SIO SISR</p>
+        <p>Administration systèmes, réseaux et cybersécurité</p>
+    </footer>
 
 </body>
 </html>
