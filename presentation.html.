@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Présentation | MBALLO AMADOU</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">MBALLO <span>AMADOU</span></a>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a class="active" href="presentation.html">Présentation</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html">Projets</a>
+        <a href="veille.html">Veille</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="page">
+    <h1>Présentation</h1>
+    <p class="subtitle">Mon parcours et mon projet professionnel</p>
+
+    <section class="card">
+        <h2>Qui suis-je ?</h2>
+        <p>
+            Je suis étudiant en BTS SIO, option SISR (Solutions
+            d'Infrastructure, Systèmes et Réseaux).
+        </p>
+        <p>
+            Je m'intéresse particulièrement à l'administration
+            des systèmes, aux réseaux informatiques et à la
+            cybersécurité.
+        </p>
+        <p>
+            Je développe mes compétences à travers des travaux
+            pratiques, des laboratoires virtuels et des projets
+            personnels.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Mon parcours</h2>
+        <p><strong>Formation :</strong> BTS SIO – Option SISR</p>
+        <p><strong>Établissement :</strong> CFA ITIS</p>
+        <p><strong>Expérience :</strong> Stage en support et administration réseau</p>
+    </section>
+
+    <section class="card">
+        <h2>Mon objectif professionnel</h2>
+        <p>
+            Évoluer dans les métiers de l'administration systèmes
+            et réseaux et de la cybersécurité, notamment comme
+            administrateur systèmes et réseaux ou technicien
+            en sécurité informatique.
+        </p>
+    </section>
+</main>
+
+<footer>© 2026 MBALLO AMADOU</footer>
+</body>
+</html>
