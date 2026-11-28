@@ -4,122 +4,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projets | MBALLO AMADOU</title>
+    <title>Mes projets | Portfolio BTS SIO SISR</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header class="header">
-    <a href="index.html" class="logo">MBALLO <span>AMADOU</span></a>
+<header>
+    <h1>Mon Portfolio</h1>
     <nav>
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
+        <a href="ecole.html">Mon école</a>
         <a href="competences.html">Compétences</a>
-        <a class="active" href="projets.html">Projets</a>
-        <a href="veille.html">Veille</a>
+        <a href="projets.html" class="active">Projets</a>
+        <a href="veille.html">Veille technologique</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 
-<main class="page">
+<main>
 
-    <h1>Mes projets informatiques</h1>
-    <p class="subtitle">Mes réalisations pratiques en systèmes, réseaux et cybersécurité</p>
+    <section class="page-header">
+        <h2>Mes projets et réalisations</h2>
+        <p>
+            Découvrez les projets pratiques réalisés durant mon BTS SIO SISR
+            ainsi que les missions effectuées pendant mes stages.
+        </p>
+    </section>
 
-    <div class="grid">
+    <!-- PREMIÈRE ANNÉE -->
+    <section class="card">
+        <h2>01 - Projets de première année</h2>
+        <p>Travaux pratiques et apprentissages réalisés durant ma première année de BTS.</p>
 
-        <section class="card">
-            <h2>🧪 Laboratoire personnel</h2>
-            <p>
-                Création d'un environnement virtuel sous VirtualBox
-                avec plusieurs machines Windows et Linux.
-            </p>
-            <ul>
-                <li>Machines virtuelles Windows et Linux</li>
-                <li>Configuration réseau</li>
-                <li>Tests de connectivité</li>
-                <li>Expérimentations en cybersécurité</li>
-            </ul>
-        </section>
+        <div class="grid">
 
-        <section class="card">
-            <h2>🔍 Analyse réseau avec Wireshark</h2>
-            <p>
-                Capture et analyse des paquets réseau afin
-                de comprendre les communications entre machines.
-            </p>
-            <ul>
-                <li>Analyse DNS et HTTP</li>
-                <li>Étude du TCP 3-way handshake</li>
-                <li>Identification des adresses IP</li>
-            </ul>
-            <img src="images/wireshark-capture.png"
-                 alt="Capture Wireshark"
-                 class="project-img">
-        </section>
+            <article class="project-card">
+                <h3>Configuration réseau avec Packet Tracer</h3>
+                <p><strong>Technologies :</strong> Cisco, Packet Tracer, TCP/IP.</p>
+                <p>
+                    Mise en place d'une infrastructure réseau,
+                    configuration des équipements et tests de connectivité.
+                </p>
+            </article>
 
-        <section class="card">
-            <h2>🔐 Audit réseau avec Nmap</h2>
-            <p>
-                Réalisation de scans réseau dans un environnement
-                de laboratoire afin d'identifier les hôtes actifs
-                et les services exposés.
-            </p>
-            <ul>
-                <li>Scan TCP SYN (-sS)</li>
-                <li>Détection de versions (-sV)</li>
-                <li>Identification des ports ouverts</li>
-            </ul>
-        </section>
+            <article class="project-card">
+                <h3>Analyse réseau avec Wireshark</h3>
+                <p><strong>Technologies :</strong> Wireshark, TCP/IP, DNS.</p>
+                <p>
+                    Capture et analyse des échanges réseau pour comprendre
+                    les protocoles et observer le trafic informatique.
+                </p>
+                <img src="images/wireshark-capture.png"
+                     alt="Capture d'analyse réseau avec Wireshark"
+                     style="width:100%; border-radius:8px;">
+            </article>
 
-        <section class="card">
-            <h2>🌐 Configuration de VLAN</h2>
-            <p>
-                Conception d'un réseau segmenté avec Cisco
-                Packet Tracer.
-            </p>
-            <ul>
-                <li>VLAN 10 – Administration</li>
-                <li>VLAN 20 – Utilisateurs</li>
-                <li>Configuration Access et Trunk</li>
-                <li>Routage inter-VLAN</li>
-                <li>Tests de connectivité</li>
-            </ul>
-        </section>
+            <article class="project-card">
+                <h3>Découverte de Linux</h3>
+                <p><strong>Technologies :</strong> Ubuntu, Kali Linux, terminal.</p>
+                <p>
+                    Utilisation des commandes Linux, gestion des fichiers,
+                    des utilisateurs et découverte de l'administration système.
+                </p>
+            </article>
 
-        <section class="card">
-            <h2>🖥️ Gestion de parc informatique – GLPI</h2>
-            <p>
-                Installation et configuration de GLPI sur Debian.
-                Gestion des utilisateurs, du matériel et des tickets
-                d'assistance informatique.
-            </p>
-            <img src="images/glpi.png"
-                 alt="Interface du projet GLPI"
-                 class="project-img">
-        </section>
+        </div>
+    </section>
 
-        <section class="card">
-            <h2>🛡️ Administration Windows Server</h2>
-            <p>
-                Mise en place d'un environnement Active Directory
-                pour administrer un domaine Windows.
-            </p>
-            <ul>
-                <li>Création d'un domaine</li>
-                <li>Gestion des utilisateurs et groupes</li>
-                <li>Configuration DNS et DHCP</li>
-                <li>Stratégies de groupe GPO</li>
-                <li>Intégration des postes au domaine</li>
-            </ul>
-        </section>
+    <!-- DEUXIÈME ANNÉE -->
+    <section class="card">
+        <h2>02 - Projets de deuxième année</h2>
+        <p>Projets d'administration systèmes, réseaux et cybersécurité.</p>
 
-    </div>
+        <div class="grid">
+
+            <article class="project-card">
+                <h3>Infrastructure Active Directory</h3>
+                <p><strong>Technologies :</strong> Windows Server, Active Directory, DNS.</p>
+                <p>
+                    Installation d'un contrôleur de domaine,
+                    création d'utilisateurs et de groupes,
+                    gestion des unités d'organisation et des stratégies GPO.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Installation et configuration de GLPI</h3>
+                <p><strong>Technologies :</strong> Debian 12, GLPI, gestion de parc.</p>
+                <p>
+                    Installation d'un serveur GLPI, inventaire du matériel,
+                    création de comptes utilisateurs et gestion des tickets
+                    d'assistance informatique.
+                </p>
+                <img src="images/glpi.png"
+                     alt="Interface du logiciel GLPI"
+                     style="width:100%; border-radius:8px;">
+            </article>
+
+            <article class="project-card">
+                <h3>Serveur de sauvegarde</h3>
+                <p><strong>Technologies :</strong> Windows Server, réseau, sauvegarde.</p>
+                <p>
+                    Mise en place d'un environnement de sauvegarde
+                    et découverte des mécanismes de protection des données.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Laboratoire de cybersécurité</h3>
+                <p><strong>Technologies :</strong> Kali Linux, Nmap, Metasploitable.</p>
+                <p>
+                    Création d'un environnement de test virtualisé,
+                    découverte de l'analyse de ports et des vulnérabilités
+                    dans un cadre de laboratoire autorisé.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- STAGE PREMIÈRE ANNÉE -->
+    <section class="card">
+        <h2>03 - Stage de première année : Ingenius Lab</h2>
+        <p><strong>Durée :</strong> 8 semaines</p>
+        <p>Stage réalisé dans le domaine du support et de l'administration réseau.</p>
+
+        <div class="grid">
+
+            <article class="project-card">
+                <h3>Diagnostic et résolution d'incidents</h3>
+                <p>
+                    Identification des problèmes informatiques,
+                    recherche des causes et mise en œuvre de solutions.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Installation et configuration de postes</h3>
+                <p>
+                    Préparation des ordinateurs, installation
+                    des logiciels et configuration des équipements.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Gestion des comptes utilisateurs</h3>
+                <p>
+                    Participation à la création et à la gestion
+                    des comptes utilisateurs dans l'environnement informatique.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- STAGE DEUXIÈME ANNÉE -->
+    <section class="card">
+        <h2>04 - Stage de deuxième année : CFA ITIS</h2>
+        <p>
+            Missions de support informatique, préparation et maintenance
+            des postes de travail.
+        </p>
+
+        <div class="grid">
+
+            <article class="project-card">
+                <h3>Réinstallation de Windows 11</h3>
+                <p>
+                    Création d'une clé USB bootable, démarrage sur le support
+                    d'installation et réinstallation de Windows 11.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Installation de Microsoft Office</h3>
+                <p>
+                    Installation de la suite Microsoft Office
+                    et préparation des applications bureautiques.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Préparation des postes informatiques</h3>
+                <p>
+                    Configuration initiale de Windows,
+                    vérification du fonctionnement et préparation
+                    des ordinateurs avant leur utilisation.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Dépannage informatique</h3>
+                <p>
+                    Diagnostic des dysfonctionnements,
+                    réinitialisation et remise en état des ordinateurs.
+                </p>
+            </article>
+
+        </div>
+    </section>
 
 </main>
 
 <footer>
-    © 2026 MBALLO AMADOU – Portfolio
+    <p>© 2026 - Portfolio BTS SIO SISR</p>
 </footer>
 
 </body>
