@@ -4,10 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mes projets | Portfolio BTS SIO SISR</title>
+    <title>Mes projets - Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
@@ -24,188 +23,38 @@
 </header>
 
 <main>
-
     <section class="page-header">
-        <h2>Mes projets et réalisations</h2>
-        <p>
-            Découvrez les projets pratiques réalisés durant mon BTS SIO SISR
-            ainsi que les missions effectuées pendant mes stages.
-        </p>
+        <h2>Mes projets et expériences</h2>
+        <p>Découvrez mes réalisations durant mes deux années de BTS SIO SISR et mes stages.</p>
     </section>
 
-    <!-- PREMIÈRE ANNÉE -->
-    <section class="card">
-        <h2>01 - Projets de première année</h2>
-        <p>Travaux pratiques et apprentissages réalisés durant ma première année de BTS.</p>
+    <section class="grid">
 
-        <div class="grid">
+        <article class="project-card">
+            <h3>Projets de première année</h3>
+            <p>Travaux pratiques et projets réalisés durant ma première année de BTS.</p>
+            <a href="projets-1annee.html">Découvrir mes projets →</a>
+        </article>
 
-            <article class="project-card">
-                <h3>Configuration réseau avec Packet Tracer</h3>
-                <p><strong>Technologies :</strong> Cisco, Packet Tracer, TCP/IP.</p>
-                <p>
-                    Mise en place d'une infrastructure réseau,
-                    configuration des équipements et tests de connectivité.
-                </p>
-            </article>
+        <article class="project-card">
+            <h3>Projets de deuxième année</h3>
+            <p>Projets en administration systèmes, réseaux et cybersécurité.</p>
+            <a href="projets-2annee.html">Découvrir mes projets →</a>
+        </article>
 
-            <article class="project-card">
-                <h3>Analyse réseau avec Wireshark</h3>
-                <p><strong>Technologies :</strong> Wireshark, TCP/IP, DNS.</p>
-                <p>
-                    Capture et analyse des échanges réseau pour comprendre
-                    les protocoles et observer le trafic informatique.
-                </p>
-                <img src="images/wireshark-capture.png"
-                     alt="Capture d'analyse réseau avec Wireshark"
-                     style="width:100%; border-radius:8px;">
-            </article>
+        <article class="project-card">
+            <h3>Stage de première année</h3>
+            <p>Mes missions et réalisations chez Ingenius Lab.</p>
+            <a href="stage-1annee.html">Découvrir mon stage →</a>
+        </article>
 
-            <article class="project-card">
-                <h3>Découverte de Linux</h3>
-                <p><strong>Technologies :</strong> Ubuntu, Kali Linux, terminal.</p>
-                <p>
-                    Utilisation des commandes Linux, gestion des fichiers,
-                    des utilisateurs et découverte de l'administration système.
-                </p>
-            </article>
+        <article class="project-card">
+            <h3>Stage de deuxième année</h3>
+            <p>Mes missions et interventions informatiques au CFA ITIS.</p>
+            <a href="stage-2annee.html">Découvrir mon stage →</a>
+        </article>
 
-        </div>
     </section>
-
-    <!-- DEUXIÈME ANNÉE -->
-    <section class="card">
-        <h2>02 - Projets de deuxième année</h2>
-        <p>Projets d'administration systèmes, réseaux et cybersécurité.</p>
-
-        <div class="grid">
-
-            <article class="project-card">
-                <h3>Infrastructure Active Directory</h3>
-                <p><strong>Technologies :</strong> Windows Server, Active Directory, DNS.</p>
-                <p>
-                    Installation d'un contrôleur de domaine,
-                    création d'utilisateurs et de groupes,
-                    gestion des unités d'organisation et des stratégies GPO.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Installation et configuration de GLPI</h3>
-                <p><strong>Technologies :</strong> Debian 12, GLPI, gestion de parc.</p>
-                <p>
-                    Installation d'un serveur GLPI, inventaire du matériel,
-                    création de comptes utilisateurs et gestion des tickets
-                    d'assistance informatique.
-                </p>
-                <img src="images/glpi.png"
-                     alt="Interface du logiciel GLPI"
-                     style="width:100%; border-radius:8px;">
-            </article>
-
-            <article class="project-card">
-                <h3>Serveur de sauvegarde</h3>
-                <p><strong>Technologies :</strong> Windows Server, réseau, sauvegarde.</p>
-                <p>
-                    Mise en place d'un environnement de sauvegarde
-                    et découverte des mécanismes de protection des données.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Laboratoire de cybersécurité</h3>
-                <p><strong>Technologies :</strong> Kali Linux, Nmap, Metasploitable.</p>
-                <p>
-                    Création d'un environnement de test virtualisé,
-                    découverte de l'analyse de ports et des vulnérabilités
-                    dans un cadre de laboratoire autorisé.
-                </p>
-            </article>
-
-        </div>
-    </section>
-
-    <!-- STAGE PREMIÈRE ANNÉE -->
-    <section class="card">
-        <h2>03 - Stage de première année : Ingenius Lab</h2>
-        <p><strong>Durée :</strong> 8 semaines</p>
-        <p>Stage réalisé dans le domaine du support et de l'administration réseau.</p>
-
-        <div class="grid">
-
-            <article class="project-card">
-                <h3>Diagnostic et résolution d'incidents</h3>
-                <p>
-                    Identification des problèmes informatiques,
-                    recherche des causes et mise en œuvre de solutions.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Installation et configuration de postes</h3>
-                <p>
-                    Préparation des ordinateurs, installation
-                    des logiciels et configuration des équipements.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Gestion des comptes utilisateurs</h3>
-                <p>
-                    Participation à la création et à la gestion
-                    des comptes utilisateurs dans l'environnement informatique.
-                </p>
-            </article>
-
-        </div>
-    </section>
-
-    <!-- STAGE DEUXIÈME ANNÉE -->
-    <section class="card">
-        <h2>04 - Stage de deuxième année : CFA ITIS</h2>
-        <p>
-            Missions de support informatique, préparation et maintenance
-            des postes de travail.
-        </p>
-
-        <div class="grid">
-
-            <article class="project-card">
-                <h3>Réinstallation de Windows 11</h3>
-                <p>
-                    Création d'une clé USB bootable, démarrage sur le support
-                    d'installation et réinstallation de Windows 11.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Installation de Microsoft Office</h3>
-                <p>
-                    Installation de la suite Microsoft Office
-                    et préparation des applications bureautiques.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Préparation des postes informatiques</h3>
-                <p>
-                    Configuration initiale de Windows,
-                    vérification du fonctionnement et préparation
-                    des ordinateurs avant leur utilisation.
-                </p>
-            </article>
-
-            <article class="project-card">
-                <h3>Dépannage informatique</h3>
-                <p>
-                    Diagnostic des dysfonctionnements,
-                    réinitialisation et remise en état des ordinateurs.
-                </p>
-            </article>
-
-        </div>
-    </section>
-
 </main>
 
 <footer>
