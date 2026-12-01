@@ -2,65 +2,98 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Présentation | MBALLO AMADOU</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="header">
-    <a href="index.html" class="logo">MBALLO <span>AMADOU</span></a>
+<header>
+    <h1>Mon Portfolio</h1>
     <nav>
         <a href="index.html">Accueil</a>
-        <a class="active" href="presentation.html">Présentation</a>
+        <a href="presentation.html" class="active">Présentation</a>
+        <a href="ecole.html">Mon école</a>
         <a href="competences.html">Compétences</a>
         <a href="projets.html">Projets</a>
-        <a href="veille.html">Veille</a>
+        <a href="veille.html">Veille technologique</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 
-<main class="page">
-    <h1>Présentation</h1>
-    <p class="subtitle">Mon parcours et mon projet professionnel</p>
+<main>
+
+    <section class="page-header">
+        <h2>Présentation</h2>
+        <p>Mon parcours, mes motivations et mon projet professionnel.</p>
+    </section>
 
     <section class="card">
         <h2>Qui suis-je ?</h2>
+
         <p>
-            Je suis étudiant en BTS SIO, option SISR (Solutions
-            d'Infrastructure, Systèmes et Réseaux).
+            Je suis étudiant en deuxième année de BTS Services Informatiques
+            aux Organisations (BTS SIO), option Solutions d'Infrastructure,
+            Systèmes et Réseaux (SISR).
         </p>
+
         <p>
-            Je m'intéresse particulièrement à l'administration
-            des systèmes, aux réseaux informatiques et à la
-            cybersécurité.
+            Je m'intéresse particulièrement à l'administration des systèmes,
+            aux réseaux informatiques, au support technique et à la cybersécurité.
         </p>
+
         <p>
-            Je développe mes compétences à travers des travaux
-            pratiques, des laboratoires virtuels et des projets
-            personnels.
+            Mon parcours de formation et mes expériences en stage me permettent
+            de développer progressivement mes compétences techniques,
+            ma capacité à résoudre des problèmes et mon autonomie.
         </p>
     </section>
 
     <section class="card">
         <h2>Mon parcours</h2>
-        <p><strong>Formation :</strong> BTS SIO – Option SISR</p>
-        <p><strong>Établissement :</strong> CFA ITIS</p>
-        <p><strong>Expérience :</strong> Stage en support et administration réseau</p>
+
+        <div class="project-card">
+            <h3>BTS SIO - Option SISR</h3>
+            <p>
+                Formation orientée vers l'administration des systèmes,
+                des réseaux, la maintenance informatique et la sécurité
+                des infrastructures.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Expérience en stage</h3>
+            <p>
+                J'ai réalisé un premier stage chez Ingenius Lab dans le domaine
+                du support et de l'administration réseau.
+            </p>
+
+            <p>
+                Mon deuxième stage au CFA ITIS me permet de participer à la
+                préparation, à la réinstallation et au dépannage de postes
+                informatiques.
+            </p>
+        </div>
     </section>
 
     <section class="card">
-        <h2>Mon objectif professionnel</h2>
+        <h2>Mon projet professionnel</h2>
+
         <p>
-            Évoluer dans les métiers de l'administration systèmes
-            et réseaux et de la cybersécurité, notamment comme
-            administrateur systèmes et réseaux ou technicien
-            en sécurité informatique.
+            Mon objectif est de poursuivre dans le domaine des systèmes,
+            des réseaux et de la cybersécurité afin de développer mes
+            compétences et d'évoluer vers des métiers tels que technicien
+            systèmes et réseaux, administrateur systèmes et réseaux
+            ou spécialiste en cybersécurité.
         </p>
     </section>
+
 </main>
 
-<footer>© 2026 MBALLO AMADOU</footer>
+<footer>
+    <p>© 2026 - Portfolio BTS SIO SISR</p>
+</footer>
+
 </body>
 </html>
