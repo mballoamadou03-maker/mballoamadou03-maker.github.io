@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets de deuxième année | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mon Portfolio</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="presentation.html">Présentation</a>
+        <a href="ecole.html">Mon école</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html" class="active">Projets</a>
+        <a href="veille.html">Veille technologique</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-header">
+        <h2>Mes projets de deuxième année</h2>
+        <p>
+            Projets pratiques réalisés dans le cadre de ma formation
+            BTS SIO SISR, autour de l'administration systèmes,
+            réseaux et cybersécurité.
+        </p>
+    </section>
+
+    <!-- PROJET 1 -->
+    <section class="card">
+        <h2>1. Administration Active Directory</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Mettre en place un environnement Windows Server permettant
+                de centraliser la gestion des utilisateurs, des ordinateurs
+                et des ressources d'un réseau informatique.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Installation et configuration de Windows Server.</li>
+                <li>Installation du rôle Active Directory Domain Services.</li>
+                <li>Création et configuration d'un domaine.</li>
+                <li>Création des utilisateurs et des groupes.</li>
+                <li>Organisation des utilisateurs dans des OU.</li>
+                <li>Intégration des postes Windows au domaine.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>Windows Server, Active Directory, Windows 10, Windows 11.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Mise en place d'un environnement de domaine permettant
+                la gestion centralisée des comptes et des postes clients.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJET 2 -->
+    <section class="card">
+        <h2>2. Configuration DHCP et DNS</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Configurer les services réseau nécessaires au fonctionnement
+                des postes clients dans un environnement Windows Server.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Configuration de l'adressage IP du serveur.</li>
+                <li>Configuration du service DHCP.</li>
+                <li>Définition d'une plage d'adresses IP.</li>
+                <li>Configuration des paramètres DNS.</li>
+                <li>Tests de résolution de noms.</li>
+                <li>Tests de connectivité entre les machines.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>Windows Server, DHCP, DNS, IPv4.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Les postes clients peuvent obtenir leurs paramètres
+                réseau et utiliser les services de résolution de noms
+                configurés dans le laboratoire.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJET 3 -->
+    <section class="card">
+        <h2>3. Gestion des stratégies de groupe GPO</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Appliquer des paramètres de sécurité et de configuration
+                aux utilisateurs et aux postes d'un domaine.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Création et configuration de stratégies GPO.</li>
+                <li>Configuration des règles de verrouillage de session.</li>
+                <li>Application de paramètres de sécurité.</li>
+                <li>Gestion des stratégies de mots de passe.</li>
+                <li>Association des GPO aux unités d'organisation.</li>
+                <li>Vérification de l'application des stratégies.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>Windows Server, Group Policy, Active Directory.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Application centralisée de paramètres de sécurité
+                et de configuration sur les machines du domaine.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJET 4 -->
+    <section class="card">
+        <h2>4. Installation et configuration de GLPI</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Mettre en place une solution de gestion de parc informatique
+                et de support technique.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Installation et découverte de GLPI.</li>
+                <li>Gestion des équipements informatiques.</li>
+                <li>Création des utilisateurs.</li>
+                <li>Création des profils techniciens et utilisateurs.</li>
+                <li>Gestion des tickets d'assistance.</li>
+                <li>Inventaire de postes et équipements.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>GLPI, gestion de parc informatique.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Utilisation de GLPI pour centraliser l'inventaire
+                informatique et la gestion des incidents.
+            </p>
+
+            <img src="images/glpi.png"
+                 alt="Capture d'écran GLPI"
+                 style="width:100%; border-radius:8px;">
+        </div>
+    </section>
+
+    <!-- PROJET 5 -->
+    <section class="card">
+        <h2>5. Mise en place d'un environnement de sauvegarde</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Découvrir la mise en place d'un serveur dédié à la sauvegarde
+                et la protection des données dans un environnement réseau.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Configuration d'un serveur de sauvegarde.</li>
+                <li>Configuration de l'adressage réseau.</li>
+                <li>Tests de communication avec les serveurs.</li>
+                <li>Analyse des problèmes de connectivité.</li>
+                <li>Découverte des mécanismes de sauvegarde.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>Serveur Windows, réseau IPv4, laboratoire virtualisé.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Mise en place et tests d'un environnement
+                de laboratoire consacré à la sauvegarde.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJET 6 -->
+    <section class="card">
+        <h2>6. Laboratoire de cybersécurité</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Découvrir les outils d'analyse réseau et de sécurité
+                dans un environnement de laboratoire contrôlé.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Utilisation de Nmap pour analyser les ports.</li>
+                <li>Découverte des services réseau.</li>
+                <li>Utilisation de Kali Linux.</li>
+                <li>Découverte de Metasploit.</li>
+                <li>Tests sur des machines de laboratoire.</li>
+                <li>Analyse des risques et vulnérabilités.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>Kali Linux, Nmap, Metasploitable, VirtualBox.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Découverte des outils de sécurité et compréhension
+                des méthodes d'analyse d'un environnement informatique.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJET 7 -->
+    <section class="card">
+        <h2>7. Réseau et segmentation VLAN</h2>
+
+        <div class="project-card">
+            <h3>Objectif</h3>
+            <p>
+                Comprendre la segmentation d'un réseau informatique
+                et la séparation logique des équipements.
+            </p>
+
+            <h3>Travaux réalisés</h3>
+            <ul>
+                <li>Découverte des VLAN.</li>
+                <li>Configuration de VLAN sur des équipements de simulation.</li>
+                <li>Organisation des réseaux logiques.</li>
+                <li>Découverte des trunks.</li>
+                <li>Tests de connectivité.</li>
+            </ul>
+
+            <h3>Environnement technique</h3>
+            <p>Cisco Packet Tracer, VLAN, commutateurs.</p>
+
+            <h3>Résultat</h3>
+            <p>
+                Compréhension de la segmentation réseau
+                et des principes de séparation des communications.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 - Portfolio BTS SIO SISR</p>
+</footer>
+
+</body>
+</html>
